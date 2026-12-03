@@ -179,7 +179,7 @@ Mind the limits of the platforms:
 venv/bin/python dev/continuous_integration/precommit.py --overwrite
 ```
 
-This re-formats the code, lints it, checks the translations, runs the .NET tests and the Godot tests (`tests/godot/`), starts every test screen (`tests/BirdDog.Tests/`), builds the game, imports the project and type-checks the scripts.
+This re-formats the code, lints it and the GitHub workflows (with actionlint and shellcheck), checks the translations, runs the .NET tests and the Godot tests (`tests/godot/`), starts every test screen (`tests/BirdDog.Tests/`), builds the game, imports the project and type-checks the scripts.
 
 **The end-to-end tests** in `tests/godot/end2end/` play the whole game, from the language select through every mission of every chapter to the end of the voyage, and once more after a restart, as players do: `test_one_player.gd` with one captain, and `test_two_players.gd` with two on the split screen.
 They click the buttons with the mouse (and now and then press the keys) and sail only with the keys (`captain_bot.gd`, finding the way with `navigator.gd`): they answer the people in the ports, pick in the line-ups (now and then the wrong one), shop, run errands, hand over goods when the boats meet, and take detours (how to steer, the shipyard, the other chapters, leaving a mission and continuing it, the chart, Esc).
